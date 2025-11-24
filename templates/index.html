@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Flask Blog</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>My Flask Blog</h1>
+        <p class="subtitle">A clean and minimal blog interface</p>
+    </header>
+
+    <section class="content">
+        <article class="post">
+            <h2 class="post-title">Welcome to My Blog</h2>
+            <p class="post-date">Posted on Nov 24, 2025</p>
+            <p class="post-body">
+                This is a very simple static blog page powered by Flask. 
+                You can customize it completely — layout, colors, posts, and structure.
+            </p>
+        </article>
+    </section>
+
+</body>
+</html>
